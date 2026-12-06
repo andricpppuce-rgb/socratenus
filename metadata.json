@@ -1,0 +1,6 @@
+{
+  "name": "STUDYSPACE",
+  "description": "An all-in-one academic workspace for students combining visual organization, exam preparation, and intelligent revision planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
